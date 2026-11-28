@@ -8,7 +8,7 @@ function wyslij(res, status, tresc, typ = 'text/plain') {
 function czekaj(ms) {
  return new Promise((resolve) => setTimeout(resolve, ms));
 }
-async function zbudujStrone() {
+async function zbudujStrone() { //
 
  const [json, szablon] = await Promise.all([
  fs.readFile('dane/sentencje.json', 'utf8'),
